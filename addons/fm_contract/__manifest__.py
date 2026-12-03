@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     "name": "FM Contract",
-    "version": "19.0.4.8.1",
+    "version": "19.0.4.9.0",
     "category": "Facility Management",
     "summary": "AMC contracts, SLA rules, scope and renewal lifecycle",
     "description": """
@@ -30,6 +30,7 @@ contract health is maintained by the account manager.
         "security/ir.model.access.csv",
         "data/ir_sequence.xml",
         "data/sale_report_repair.xml",
+        "data/account_move_actions.xml",
         "views/fm_contract_service_item_views.xml",
         "views/fm_contract_agreement_template_views.xml",
         "views/fm_sla_rule_views.xml",

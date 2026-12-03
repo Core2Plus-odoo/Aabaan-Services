@@ -749,7 +749,8 @@ class SaleOrder(models.Model):
         lifecycle, and fm_fsm's visit generation — sees an order that is
         already marked as a contract.
         """
-        self._fm_autodetect_contracts()
+        if not self.env.context.get("fm_skip_contract_detect"):
+            self._fm_autodetect_contracts()
         res = super().action_confirm()
         contracts = self.filtered(lambda o: o.is_fm_contract and not o.fm_lifecycle)
         if contracts:

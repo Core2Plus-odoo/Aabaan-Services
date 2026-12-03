@@ -11,3 +11,4 @@ from . import sale_order_template
 from . import crm_lead
 from . import sale_order_client_document
 from . import fm_quotation_wording
+from . import account_move
